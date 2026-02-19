@@ -302,8 +302,11 @@
     0%, 100% { opacity: 1; }
     50% { opacity: 0; }
   }
+  /* --- SP-ONLY BR --- */
+  br.sp-only { display: none; }
   /* --- RESPONSIVE --- */
   @media (max-width: 600px) {
+    br.sp-only { display: inline; }
     nav {
       padding: 16px 20px;
     }
@@ -358,12 +361,12 @@
   <div class="section-label"><span>01</span> — About</div>
   <div class="reveal">
     <p class="about-text">
-      つくりたいものを、ノリとAIでつくってみるクラブ。
+      つくりたいものを、<br class="sp-only">ノリとAIでつくってみるクラブ。
     </p>
     <div class="about-detail">
       <p>
-        vibe codingとは、バイブス（ノリ）でコーディングすることらしい。<br>
-        なので、そういうのをやりましょう。で、たまに集まって、<br>
+        vibe codingとは、バイブス（ノリ）で<br class="sp-only">コーディングすることらしい。<br>
+        なので、そういうのをやりましょう。<br class="sp-only">で、たまに集まって、<br>
         見せあったり、コーヒー飲んだりしましょう。
       </p>
     </div>
